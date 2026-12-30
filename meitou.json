@@ -1,0 +1,7 @@
+{
+  "id": "livelyshoppers",
+  "version": "1.11.0",
+  "apiVersion": 9,
+  "assemblies": ["LivelyShoppers.dll"],
+  "entry": "LivelyShoppers.LivelyShoppersMod"
+}
