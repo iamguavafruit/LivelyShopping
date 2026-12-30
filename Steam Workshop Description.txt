@@ -1,0 +1,19 @@
+Lively Shoppers for MeitouClient
+
+NPCs earn wages, browse your counters in person, form saved shopping goals, save for better gear, buy food and first aid when needed, trade in stacks, reset inventories, and sell back items they bought from you.
+
+Requires MeitouClient 0.44.0 or newer (tested with 0.57.0 and 0.59.2). This is a code mod and will not work as a normal vanilla Kenshi mod.
+
+New in 1.12.0:
+- Patrol guards and gate guards can leave their route/post after a configurable interval, walk to nearby player counters, browse, and return to duty.
+- NPCs that spot something desirable but cannot afford it save a persistent wish for that exact item.
+- Once the group purse has enough cats, they travel to a counter selling the item and buy it.
+- Guards prioritize weapon, armour and medical upgrades; citizens can save to arm and protect themselves.
+- Hunger and first-aid needs override savings so NPCs still eat and heal.
+- Goal money is protected from ordinary impulse shopping, while urgent food/medical purchases remain possible.
+
+Also includes configurable wages and savings, hungry-buyer meals, town-shop fallback, trader bulk purchases, automatic better-gear equipping, safe inventory resets, right-click buy-back, faction tastes, and optional logging.
+
+Install: copy the LivelyShoppers folder into Kenshi/mods, enable it in the Meitou launcher, then restart. Back up your save before using inventory resets.
+
+GitHub: https://github.com/iamguavafruit/LivelyShopping
